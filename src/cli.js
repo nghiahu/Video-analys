@@ -13,6 +13,7 @@ import { prepareVideo } from './lib/prepare.js';
 import { validateVideo } from './lib/validate.js';
 import { syncIndexes } from './lib/sync.js';
 import { searchClips } from './lib/search.js';
+import { transcribeVideo } from './lib/transcribe.js';
 
 function parseArgs(argv) {
   const positional = [];
@@ -47,6 +48,11 @@ Commands:
     --id <video_id>                  Custom video_id (default: auto-slugified filename)
     --force                          Re-extract even if duplicate sha256 exists
     --overwrite-scaffold             Overwrite existing summary.md/clips.md scaffolds
+    --transcribe                     Also run speech transcription after prepare
+  transcribe <video_id> [options]    Extract transcript.json (word timestamps) & transcript.srt
+    --model <size>                   Whisper model (tiny|base|small|medium, default: small)
+    --language <lang>                Language code (default: vi)
+    --srt <file>                     Import existing .srt file instead of running ASR
   validate <video_id>                Validate summary.md & clips.md (structure, timecodes, overlaps, fields)
   finalize <video_id>                Run validate -> mark processing.json completed -> sync indexes -> clean tmp
   sync                               Rebuild metadata/INDEX.md & metadata/TOPICS.md from source files
@@ -121,8 +127,27 @@ async function main() {
           force: Boolean(flags.force),
           overwriteScaffold: Boolean(flags['overwrite-scaffold']),
         });
+        if (!result.duplicate_detected && flags.transcribe && result.video_id) {
+          result.transcription = transcribeVideo(result.video_id, {
+            model: flags.model || 'small',
+            language: flags.language || 'vi',
+            srtPath: flags.srt || null,
+          });
+        }
         console.log(JSON.stringify(result, null, 2));
         if (result.duplicate_detected) process.exit(2);
+        break;
+      }
+
+      case 'transcribe': {
+        const videoId = positional[1];
+        if (!videoId) throw new Error('Usage: node src/cli.js transcribe <video_id>');
+        const result = transcribeVideo(videoId, {
+          model: flags.model || 'small',
+          language: flags.language || 'vi',
+          srtPath: flags.srt || null,
+        });
+        console.log(JSON.stringify(result, null, 2));
         break;
       }
 

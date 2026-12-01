@@ -1,0 +1,84 @@
+{
+  "pipeline_version": "2.0",
+  "video_id": "20260911-152253",
+  "source_path": "videos/20260911-152253.mp4",
+  "fingerprints": {
+    "sha256": "4856d4889d20214a9b510d7e281d6fc6b295524e2bd6fe0b73d95c18aaa7440d",
+    "file_size_bytes": 1079512193,
+    "duration_sec": 582.8,
+    "resolution": "1440x2560",
+    "fps": 30,
+    "video_codec": "h264"
+  },
+  "extraction": {
+    "extracted_at": "2026-11-26T02:03:59.038Z",
+    "scene_detector": {
+      "method": "scdet",
+      "threshold": 10
+    },
+    "silence_detector": {
+      "noise_db": -35,
+      "min_duration_sec": 0.7
+    },
+    "chunk_strategy": "boundary_with_3s_overlap",
+    "scene_change_candidates": [
+      {
+        "timestamp": 7.43,
+        "timecode": "00:00:07",
+        "score": 16.24,
+        "type": "scene_change_candidate"
+      },
+      {
+        "timestamp": 115.2,
+        "timecode": "00:01:55",
+        "score": 16.31,
+        "type": "scene_change_candidate"
+      },
+      {
+        "timestamp": 248.87,
+        "timecode": "00:04:08",
+        "score": 16.27,
+        "type": "scene_change_candidate"
+      },
+      {
+        "timestamp": 334.3,
+        "timecode": "00:05:34",
+        "score": 17,
+        "type": "scene_change_candidate"
+      },
+      {
+        "timestamp": 435.93,
+        "timecode": "00:07:15",
+        "score": 24.64,
+        "type": "scene_change_candidate"
+      },
+      {
+        "timestamp": 440.57,
+        "timecode": "00:07:20",
+        "score": 23.99,
+        "type": "scene_change_candidate"
+      },
+      {
+        "timestamp": 452.5,
+        "timecode": "00:07:32",
+        "score": 12.7,
+        "type": "scene_change_candidate"
+      },
+      {
+        "timestamp": 456.63,
+        "timecode": "00:07:36",
+        "score": 17.52,
+        "type": "scene_change_candidate"
+      }
+    ],
+    "silence_ranges": [
+      {
+        "start": 581.65,
+        "end": 582.8,
+        "duration": 1.15
+      }
+    ]
+  },
+  "status": "completed",
+  "completed_at": "2026-11-26T02:08:47.285Z"
+}

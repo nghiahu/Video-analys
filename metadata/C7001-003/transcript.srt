@@ -1,0 +1,499 @@
+1
+00:00:09,670 --> 00:00:12,240
+3, 2, 1, Action!
+
+2
+00:00:13,240 --> 00:00:14,300
+Ok, từ từ nha, rồi.
+
+3
+00:00:15,540 --> 00:00:20,290
+Làm một bà xưa ở đại ra với nhiều viên cứu nè, đặc biệt về A.I. tại Nguyễn Trí.
+
+4
+00:00:20,750 --> 00:00:28,300
+Cô, bà xưa anh thấy phản án học tập, và thì cùng với A.I. có các bạn trẻ viện, bạn trẻ Việt Nam, Việt Nô, như thế nào?
+
+5
+00:00:30,610 --> 00:00:32,990
+Ờ, theo... hôm nay, xương tâu hả, hay xương cô?
+
+6
+00:00:33,570 --> 00:00:34,190
+Theo tâu đi hả?
+
+7
+00:00:36,010 --> 00:00:38,450
+Theo tôi nghĩ thì thật ra không nên so sánh.
+
+8
+00:00:38,910 --> 00:00:42,810
+Vì khi mình so sánh là có một cái bản trắc thua thiệt mới gọi là so sánh.
+
+9
+00:00:43,330 --> 00:00:48,130
+Tôi thấy là các bạn xin vì Việt Nam của mình thì không kém item khu vực hoặc ở trên thế giới cả.
+
+10
+00:00:48,490 --> 00:00:53,130
+Các bạn học rất là nhanh, với lại cái nền tảng tốn học của mình rất là vững,
+
+11
+00:00:53,290 --> 00:00:56,970
+cho nên các bạn học A.I. rất là nhanh, nên tôi nghĩ là đó là không có gì để phải đặt câu hỏi
+
+12
+00:00:56,970 --> 00:01:02,350
+là các bạn xin vì Việt Nam của mình sao bất, các bạn trên thế giới.
+
+13
+00:01:02,350 --> 00:01:08,250
+Chỉ có một điều nhỏ, tôi muốn nói tới là chúng ta bị thiếu một số giáo trình
+
+14
+00:01:08,250 --> 00:01:10,550
+ví bằng tiến việt, phạt vị trạng dãi A.I. bằng tiến việt.
+
+15
+00:01:10,770 --> 00:01:14,050
+Thì cái đó thì sinh viên Việt Nam của mình hơi bị thua thiệt một chút.
+
+16
+00:01:42,030 --> 00:01:43,290
+Cô nghe, cô nghe.
+
+17
+00:01:51,960 --> 00:01:56,340
+Một mùi lớn nhất của cô khi đưa các xương trình đào tạng quốc tế về Việt Nam là vì
+
+18
+00:01:56,340 --> 00:02:00,540
+và cho cô thì một chút sau đây ai cần hiểu tụi nào để cô sẽ làm việc triệu phần?
+
+19
+00:02:02,320 --> 00:02:09,200
+Nói tiếp với câu hỏi lúc nãy của em thì lý do mà tụi cho chúng tôi.
+
+20
+00:02:10,420 --> 00:02:14,500
+Tại vì em hỏi là cô, lý do mà chút.
+
+21
+00:02:15,740 --> 00:02:18,240
+Không, mình đang nói A.I. the mix mà phải chúng tôi chứ.
+
+22
+00:02:18,420 --> 00:02:18,700
+Đúng không?
+
+23
+00:02:19,180 --> 00:02:19,900
+Đúng không?
+
+24
+00:02:20,520 --> 00:02:26,120
+Thì giờ tiếp theo câu hỏi lúc nãy là vì sinh viên Việt Nam thì rất là giỏi, đúng không?
+
+25
+00:02:26,180 --> 00:02:31,160
+Mình chỉ thiếu một cái có một giảng dạy ở tiến việt.
+
+26
+00:02:31,240 --> 00:02:33,940
+Thì chính vì vậy mà chúng ta lập ra A.I. the mix.
+
+27
+00:02:34,440 --> 00:02:40,140
+Lý do là để cho múng tạo ra một thế hệ mới, có thể với slogan của A.I. the mix
+
+28
+00:02:40,140 --> 00:02:49,860
+là team big, build smart and learn A.I.
+
+29
+00:02:49,860 --> 00:02:53,660
+có thể làm chủ được công nghệ và có thể dám nghĩ ra là mình có thể một ngày nào đấy.
+
+30
+00:02:53,740 --> 00:02:58,020
+Mình có thể xây dựng được một mua hình nền tảng lớn, ví dụ như thế.
+
+31
+00:02:58,160 --> 00:02:59,300
+Thay vì là chỉ là ứng dụng mà thôi.
+
+32
+00:03:01,340 --> 00:03:04,420
+Một 97 mà chúng ta lập A.I. the mix.
+
+33
+00:03:08,400 --> 00:03:12,060
+Câu hỏi thứ hai của em là một kỷ C.A.I.
+
+34
+00:03:12,320 --> 00:03:12,720
+Đúng rồi.
+
+35
+00:03:13,080 --> 00:03:15,980
+Thì một kỷ C.A.I. thì nãy học cái gì à?
+
+36
+00:03:16,380 --> 00:03:17,420
+Is that what you ask me?
+
+37
+00:03:21,350 --> 00:03:25,230
+Một kỷ C.A.I. cần yếu tố nào để công việc đạt địa hiệu quả?
+
+38
+00:03:25,670 --> 00:03:26,030
+Ok.
+
+39
+00:03:26,590 --> 00:03:28,510
+Thì tôi không nghĩ đơn giản một kỷ C.A.I.
+
+40
+00:03:28,610 --> 00:03:31,790
+cứ là một kỷ C.A.I. lập trình hay bất cứ một lĩnh vật nào
+
+41
+00:03:31,790 --> 00:03:34,830
+thì cũng phải hiểu, còn phải hiểu được các cốt lõi của công nghệ đấy.
+
+42
+00:03:35,090 --> 00:03:37,050
+Tại sao nó hoạt động như thế.
+
+43
+00:03:37,570 --> 00:03:41,550
+Chứ không thể học cái cựu dạng ăn sợ thì học rất là nhanh.
+
+44
+00:03:41,550 --> 00:03:43,170
+Thì cái gì mình quả hiểu một hiệu nền tảng
+
+45
+00:03:44,070 --> 00:03:46,750
+và hiểu một rất là cận cải và cơ bản để từ đó
+
+46
+00:03:46,750 --> 00:03:53,050
+vừa vào cái nền tảng đó mình mới xây dựng được dẫn cái mô đồ on top của nó.
+
+47
+00:03:53,890 --> 00:03:56,170
+Có cần nói lại câu này không nhỉ? Câu này tiếng Việt nói sao?
+
+48
+00:04:03,120 --> 00:04:04,260
+Đồn hơn thì bỏ luôn câu đấy.
+
+49
+00:04:15,330 --> 00:04:18,830
+Hôm nay câu H.A.I. thì mấy câu đó nó cứ giống giống mà
+
+50
+00:04:18,830 --> 00:04:21,030
+mấy câu em dựng ra nó cứ tư tựa.
+
+51
+00:04:21,650 --> 00:04:23,250
+Cô trả lời nó cũng sẽ tư tựa.
+
+52
+00:04:23,810 --> 00:04:26,530
+Với lại mình đâu có trả lời từng đó câu rồi đúng không?
+
+53
+00:04:26,530 --> 00:04:29,150
+Em làm clip ra hay mỗi người nói hai câu lo công, right?
+
+54
+00:04:49,120 --> 00:04:52,980
+Về phương pháo học tập thì A.I. The Mix đang theo đuổi
+
+55
+00:04:52,980 --> 00:04:56,780
+một phương pháo học tập giữa project-based learning.
+
+56
+00:04:57,000 --> 00:05:00,620
+Tức là mình vừa học, mình vừa thực hành và xây dựng
+
+57
+00:05:00,620 --> 00:05:03,500
+những cái mô hơn những cái project mà dựa vào những kiến thức mình đang học.
+
+58
+00:05:04,000 --> 00:05:07,440
+Như vậy thì cái sự hiểu biết của mình nó đào sau hơn.
+
+59
+00:05:09,340 --> 00:05:11,820
+Và khi mình xây một cái project-based learning
+
+60
+00:05:11,820 --> 00:05:14,660
+thì mình vẫn vừa có personalize.
+
+61
+00:05:15,100 --> 00:05:18,780
+Tức là thêm personalize, personalize là cái gì?
+
+62
+00:05:19,540 --> 00:05:20,180
+Cá nhân hóa.
+
+63
+00:05:20,320 --> 00:05:20,860
+Cá nhân hóa.
+
+64
+00:05:23,310 --> 00:05:26,190
+Cá thẻ hóa à? Cá nhân hóa vậy nha.
+
+65
+00:05:26,970 --> 00:05:28,630
+Nhưng mà project-based thì phải nói tiếng Anh nha.
+
+66
+00:05:32,920 --> 00:05:34,060
+No project-based thì.
+
+67
+00:05:34,800 --> 00:05:35,360
+Personalize.
+
+68
+00:05:42,260 --> 00:05:45,700
+Hôm nay mình cũng cố gắng nói cho nó nữa edit.
+
+69
+00:05:58,000 --> 00:06:00,540
+Kiến thức A.I. thì rất là rộng lớn.
+
+70
+00:06:00,540 --> 00:06:04,920
+Và cái khái này với A.I. nó rất là sau.
+
+71
+00:06:05,280 --> 00:06:09,880
+Thành ra là mình nghĩ để dạy cho các bạn được học được A.I.
+
+72
+00:06:09,920 --> 00:06:13,180
+một cách bài bản thì mình sẽ,
+
+73
+00:06:13,540 --> 00:06:17,020
+A.I. để mix sẽ dựa theo cách project-based learning.
+
+74
+00:06:17,180 --> 00:06:19,860
+Tức là cứ học về kiến thức A.I.
+
+75
+00:06:19,940 --> 00:06:23,320
+thì mình sẽ xây dựng được một dự án để thực hành.
+
+76
+00:06:23,780 --> 00:06:26,980
+Bên cạnh đó thì vẫn có thêm là personalize A.I.
+
+77
+00:06:27,100 --> 00:06:29,080
+Tức là dựa vào kiến thức trên đủ các bạn
+
+78
+00:06:29,080 --> 00:06:34,520
+thì mình sẽ lập ra một curriculum phù hợp lại từng cá nhân đấy.
+
+79
+00:06:43,300 --> 00:06:44,420
+Con hỏi đó rất là hai.
+
+80
+00:06:45,200 --> 00:06:48,400
+Cái gì làm cho mình khác biệt với những khóa học khác
+
+81
+00:06:48,400 --> 00:06:53,520
+thì theo tôi nghĩ khóa học của mình thì mình vừa có chiều sau.
+
+82
+00:06:53,940 --> 00:06:55,360
+Lẫn chiều rộng.
+
+83
+00:06:55,870 --> 00:06:59,870
+Những khóa học này được xây dựng ra để đào tạo các em
+
+84
+00:06:59,870 --> 00:07:03,030
+về kiến thức cơ bản với A.I. và cả chiều sau của nó
+
+85
+00:07:03,030 --> 00:07:04,970
+để mà hiểu được ví dụ như là cơ bản
+
+86
+00:07:04,970 --> 00:07:09,070
+mình không chỉ đang dạng dạy là ROM như thế nào, ứng dụng A.I. như thế nào
+
+87
+00:07:09,790 --> 00:07:13,050
+mà mình còn có thể hơn thế nữa, ví dụ học viên học xong
+
+88
+00:07:13,050 --> 00:07:16,570
+các bạn có thể là, ví dụ mình muốn tình trĩnh một mô hình, đúng không?
+
+89
+00:07:16,870 --> 00:07:18,910
+Thì làm sao mà mình có thể làm tình trĩnh mô hình
+
+90
+00:07:18,910 --> 00:07:22,970
+với một optimize được cái cost tình trĩnh mà vẫn pass
+
+91
+00:07:22,970 --> 00:07:24,130
+từ những benchmark mà mình muốn.
+
+92
+00:07:24,490 --> 00:07:27,350
+Còn nãy mà các bạn không biết là các bạn cứ đi giống như
+
+93
+00:07:27,350 --> 00:07:28,930
+một game đáy biển.
+
+94
+00:07:30,800 --> 00:07:32,560
+Cho nên các khác ở đó là cái chiều sau.
+
+95
+00:07:33,040 --> 00:07:34,820
+Và bên cạnh chiều sau phải có chiều rộng.
+
+96
+00:07:35,100 --> 00:07:37,560
+Đấy là mình phải cover được một cái phố rất rộng về A.I.
+
+97
+00:07:37,600 --> 00:07:40,600
+Chứ không phải chỉ hiểu đơn thường một gia đoạn nào đó của A.I. mà thôi.
+
+98
+00:07:41,340 --> 00:07:46,000
+Thì tôi nghĩ đó là cái tất biệt giữa A.I. The Mix chương trình đào tạo này
+
+99
+00:07:46,000 --> 00:07:47,120
+với những chương trình đào tạo khác.
+
+100
+00:07:47,440 --> 00:07:50,180
+Còn thêm đó là để ấy dạy được A.I. vừa có chiều sau
+
+101
+00:07:50,180 --> 00:07:52,560
+và có chiều rộng thì mình phải đồ hỏi giãn viên
+
+102
+00:07:52,560 --> 00:07:54,400
+phải đủ kinh nghiệm giãn dạy.
+
+103
+00:07:54,500 --> 00:07:56,200
+Thì cái đồ ngữ giãn dạy của A.I. The Mix
+
+104
+00:07:56,200 --> 00:07:59,660
+là những chuyên gia đã đang và được giãn dạy ở đúng không?
+
+105
+00:08:04,460 --> 00:08:05,980
+Hồi nãy giờ cô hôm nhớ nhá.
+
+106
+00:08:18,580 --> 00:08:20,480
+Cái này thì có 2 điều để đang nói.
+
+107
+00:08:20,860 --> 00:08:23,320
+Cái thứ nhất là không có gì phải lo cả.
+
+108
+00:08:23,640 --> 00:08:28,540
+Vì thế giới lúc nào cũng thay đổi lúc luôn có những công nghệ mới xảy ra.
+
+109
+00:08:29,020 --> 00:08:32,860
+Thì các bạn lo ngại A.I. là cái sự A.I. thế công việc của mình.
+
+110
+00:08:33,220 --> 00:08:33,640
+Đúng không?
+
+111
+00:08:33,920 --> 00:08:34,680
+Hoặc là...
+
+112
+00:08:34,680 --> 00:08:39,180
+Nhưng mà trước hãy mình phải biết là bây giờ thật tế đang cho chỉ ra
+
+113
+00:08:39,180 --> 00:08:43,620
+là các công ty đam, các con người hiểu biết về A.I.
+
+114
+00:08:43,620 --> 00:08:49,720
+Hầu hết những nhân viên được mướng bây giờ là cần phải biết A.I. thì trường đang thiếu hụt.
+
+115
+00:08:49,920 --> 00:08:53,980
+Nên các bạn càng học A.I. càng sớm, càng tốt cho các bạn.
+
+116
+00:08:54,340 --> 00:08:55,640
+Đó là nỗ lo thứ nhất, đúng không?
+
+117
+00:08:55,940 --> 00:08:58,180
+Nỗ lo thứ 2 mà mình vẫn nghe người ta nói là
+
+118
+00:08:58,180 --> 00:09:02,520
+khi mà có A.I. ra thì sẽ thay thêm rất nhiều công việc
+
+119
+00:09:02,520 --> 00:09:04,360
+thì là xa thải nhiều.
+
+120
+00:09:04,680 --> 00:09:08,860
+Nhưng mà cứ mẫu công nghệ ra đời thì có 1 số việc mất đi
+
+121
+00:09:08,860 --> 00:09:10,040
+thì xin ra những việc mới.
+
+122
+00:09:10,420 --> 00:09:15,060
+Thì những việc mới mà xin ra sau khi mọi người ạp ở sử dụng A.I. vào hoạt động
+
+123
+00:09:15,060 --> 00:09:16,920
+thì là nó phải liên quan tới A.I.
+
+124
+00:09:17,660 --> 00:09:18,940
+Nên các bạn càng học A.I.
+
+125
+00:09:23,590 --> 00:09:24,150
+Xong rồi đúng không?
